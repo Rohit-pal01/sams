@@ -3,6 +3,11 @@ error_reporting(0);
 include '../Includes/dbcon.php';
 include '../Includes/session.php';
 
+$filename = "Attendance_list_" . date("Y-m-d");
+header("Content-type: application/vnd.ms-excel");
+header("Content-Disposition: attachment; filename=".$filename."-report.xls");
+header("Pragma: no-cache");
+header("Expires: 0");
 ?>
         <table border="1">
         <thead>
@@ -22,7 +27,6 @@ include '../Includes/session.php';
         </thead>
 
 <?php 
-$filename="Attendance list";
 $dateTaken = date("Y-m-d");
 
 $cnt=1;			
@@ -59,10 +63,6 @@ echo '
 <td>'.$dateTimeTaken=$row['dateTimeTaken'].'</td>	 					
 </tr>  
 ';
-header("Content-type: application/octet-stream");
-header("Content-Disposition: attachment; filename=".$filename."-report.xls");
-header("Pragma: no-cache");
-header("Expires: 0");
 			$cnt++;
 			}
 	}

@@ -81,7 +81,7 @@ if(isset($_POST['save'])){
               $dateCreated = date("Y-m-d");
 
     $query=mysqli_query($conn,"update tblclassteacher set firstName='$firstName', lastName='$lastName',
-    emailAddress='$emailAddress', password='$password',phoneNo='$phoneNo', classId='$classId',classArmId='$classArmId'
+    emailAddress='$emailAddress', phoneNo='$phoneNo', classId='$classId',classArmId='$classArmId'
     where Id='$Id'");
             if ($query) {
                 

@@ -21,7 +21,7 @@ session_start();
 
 </head>
 
-<body class="bg-gradient-login" style="background-image: url('img/logo/loral1.jpe00g');">
+<body class="bg-gradient-login">
     <!-- Login Content -->
     <div class="container-login">
         <div class="row justify-content-center">
